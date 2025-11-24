@@ -1,0 +1,4 @@
+{"logTime": "1124/185351", {"lineNo":0,"logLevel":2,"message":"Migrate_Schedule: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2025-11-24T18:53:51.835Z"}}
+{"logTime": "1124/185602", {"lineNo":0,"logLevel":2,"message":"WorkspaceManager: count of workspaces on close: 0","source":"Fluid Local Collaborator","timestamp":"2025-11-24T18:56:02.519Z"}}
+{"logTime": "1124/190006", {"lineNo":0,"logLevel":2,"message":"Migrate_Schedule: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2025-11-24T19:00:06.674Z"}}
+{"logTime": "1124/190914", {"lineNo":0,"logLevel":2,"message":"WorkspaceManager: count of workspaces on close: 0","source":"Fluid Local Collaborator","timestamp":"2025-11-24T19:09:14.720Z"}}

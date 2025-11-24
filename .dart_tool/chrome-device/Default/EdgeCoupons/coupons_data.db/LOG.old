@@ -1,0 +1,5 @@
+2025/11/25-00:23:52.618 3cc0 Creating DB C:\Users\Alexa\AppData\Local\Temp\flutter_tools.907bac01\flutter_tools_chrome_device.5bd1d81a\Default\EdgeCoupons/coupons_data.db since it was missing.
+2025/11/25-00:23:52.655 3cc0 Reusing MANIFEST C:\Users\Alexa\AppData\Local\Temp\flutter_tools.907bac01\flutter_tools_chrome_device.5bd1d81a\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2025/11/25-00:25:54.398 4010 Level-0 table #5: started
+2025/11/25-00:25:54.406 4010 Level-0 table #5: 672524 bytes OK
+2025/11/25-00:25:54.412 4010 Delete type=0 #3
